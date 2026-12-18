@@ -1,0 +1,44 @@
+<!--
+title: Book a demo · Pursync
+description: Book a demo of the Pursync AI call receptionist, or talk to us about enterprise IT and other services.
+nav:
+-->
+<section class="page-hero aurora">
+  <div class="orbs" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span></div>
+  <div class="wrap contact-top">
+    <p class="kicker">Book a demo</p>
+    <h1>Tell us about your calls.<br> We'll show you <span class="glow">Pursync answering them.</span></h1>
+  </div>
+  <div class="wrap contact">
+    <div>
+      <dl>
+        <dt>Mail</dt><dd><a href="mailto:sales@pursync.in">sales@pursync.in</a></dd>
+      </dl>
+    </div>
+
+    <div>
+      <!-- To receive submissions directly, set data-endpoint to your form service URL (see README). Without it, the form opens the visitor's email app. -->
+      <form class="form panel" data-contact data-endpoint="" data-mailto="sales@pursync.in" novalidate>
+        <fieldset>
+          <legend>What would you like to talk about?</legend>
+          <div class="opts three">
+            <label><input type="radio" name="topic" value="demo" data-label="AI receptionist demo" checked><span>AI receptionist demo</span></label>
+            <label><input type="radio" name="topic" value="it" data-label="Enterprise IT services"><span>Enterprise IT services</span></label>
+            <label><input type="radio" name="topic" value="other" data-label="Other services"><span>Other services</span></label>
+          </div>
+          <p class="hint" data-hint></p>
+        </fieldset>
+        <div class="fields">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-org">Department or company</label><input id="f-org" name="org" autocomplete="organization" required><span class="err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-phone">Phone <span class="muted">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"><span class="err" aria-live="polite"></span></div>
+          <div class="field full"><label for="f-detail" data-detail-label>Your calls, languages and current setup</label><textarea id="f-detail" name="detail" required></textarea><span class="err" aria-live="polite"></span></div>
+          <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+        </div>
+        <div class="form-foot"><button class="btn btn-primary" type="submit">Send</button><p>We'll get back to you soon.</p></div>
+      </form>
+      <div class="form-status" role="status" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>

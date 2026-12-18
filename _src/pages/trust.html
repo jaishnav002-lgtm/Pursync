@@ -1,0 +1,99 @@
+<!--
+title: Trust and data · Pursync
+description: How Pursync handles call data: where it lives, who holds the keys, how personal details are masked, and how to report a security issue.
+nav: trust
+-->
+<section class="page-hero aurora">
+  <div class="orbs" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span></div>
+  <div class="wrap reveal">
+    <p class="kicker">Trust and data</p>
+    <h1>What happens to call data,<br> in plain words.</h1>
+    <p class="lede">Your callers trust you with their details. This page explains where call data goes, who can see it and how long it is kept, so your security team can check it for themselves.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal"><p class="kicker">Commitments</p><h2>Four things that hold in every setup.</h2></div>
+    <div class="rows reveal d1">
+      <div><h4>Callers always know</h4><p>Every call opens by saying it's an automated assistant, and the caller can ask for a person at any time.</p></div>
+      <div><h4>Personal details masked</h4><p>Phone numbers and ID numbers are hidden in transcripts before anything is stored.</p></div>
+      <div><h4>You decide how long</h4><p>You choose how long recordings are kept, or turn recording off. Deletions are logged.</p></div>
+      <div><h4>Not used for training</h4><p>Your calls are not used to train our models or anyone else's.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="kicker">Masking</p><h2>What the caller says, and what gets stored.</h2></div>
+      <p class="body">Personal details are masked before a transcript is saved. Switch between the two views to see the difference.</p>
+    </div>
+    <div class="mask-demo reveal" data-mask>
+      <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-mask-btn="said" aria-pressed="true">What the caller said</button><button type="button" data-mask-btn="stored" aria-pressed="false">What gets stored</button></div>
+      <p class="line">Caller: My number is <span class="pii"><span class="a">98765 43210</span><span class="b" aria-hidden="true">[phone]</span></span> and my property ID is <span class="pii"><span class="a">PT-0471-2209</span><span class="b" aria-hidden="true">[property ID]</span></span>. My name is <span class="pii"><span class="a">Lakshmi Devi</span><span class="b" aria-hidden="true">[name]</span></span>.</p>
+      <p class="example-note" style="margin-top:22px">Example, not a real caller</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="deploy">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="kicker">Where it runs</p><h2>Your data stays where your policy says.</h2></div>
+      <p class="body">Pursync works the same way in all three setups. What changes is where data lives and who holds the keys.</p>
+    </div>
+    <div class="deploy reveal" data-deploy>
+      <div class="seg" role="group" aria-label="Choose a setup"><button type="button" data-dep="cloud" aria-pressed="true">Pursync cloud</button><button type="button" data-dep="yourcloud" aria-pressed="false">Your cloud</button><button type="button" data-dep="onprem" aria-pressed="false">Your own servers</button></div>
+      <div class="deploy-map">
+        <div class="dbox" data-box="tel"><h4>Phone line</h4><p>Your existing numbers and exchange</p><span class="where"></span></div>
+        <div class="dbox" data-box="eng"><h4>Pursync engine</h4><p>Listens, understands, applies your rules</p><span class="where"></span></div>
+        <div class="dbox" data-box="rec"><h4>Call records and audit log</h4><p>Transcripts, decisions, masked details</p><span class="where"></span></div>
+        <div class="dbox" data-box="sys"><h4>Your systems</h4><p>Records, bookings, tickets, payments</p><span class="where"></span></div>
+      </div>
+      <p class="deploy-key"><span><i class="y"></i>Inside your organisation</span><span><i></i>Run for you by Pursync</span></p>
+      <dl class="spec deploy-facts">
+        <div><dt>Call data lives</dt><dd></dd></div>
+        <div><dt>Encryption keys</dt><dd></dd></div>
+        <div><dt>Best for</dt><dd></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal"><p class="kicker">Security controls</p><h2>How the system is protected.</h2></div>
+    <div class="rows reveal d1">
+      <div><h4>ISO certified</h4><p>ISO/IEC 27001:2022 for information security and ISO 9001:2015 for quality. <a href="certifications.html">See our certifications</a></p></div>
+      <div><h4>Encryption</h4><p>Call data is encrypted in transit and at rest, including recordings, transcripts and backups.</p></div>
+      <div><h4>Access control</h4><p>Sign-in through your identity provider, access by role, and every admin action in the audit log.</p></div>
+      <div><h4>Network</h4><p>Only the connections the phone line and your integrations need. Admin access behind a VPN and multi-factor sign-in.</p></div>
+      <div><h4>Your audit</h4><p>We work with your security team or auditor, and fix findings before going live.</p></div>
+      <div><h4>Incidents</h4><p>If something goes wrong, affected clients hear from us straight away, and we report it as Indian law requires.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal"><p class="kicker">Indian law</p><h2>Designed around the rules you work under.</h2></div>
+    <div class="rows reveal d1">
+      <div><h4>Digital Personal Data Protection Act</h4><p>Pursync processes call data only on your instructions, under a data processing agreement with each client.</p></div>
+      <div><h4>CERT-In directions</h4><p>Logging and incident reporting are built in from the start.</p></div>
+      <div><h4>Data in India</h4><p>In our cloud, call data stays in India. In your setup, it stays wherever you keep it.</p></div>
+      <div><h4>Other services</h4><p>In our cloud, any outside services that touch call data, such as hosting or SMS, are named in your contract. On your own servers, there are none.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="disclosure">
+  <div class="wrap split">
+    <div class="reveal"><p class="kicker">Responsible disclosure</p><h2>Found a security issue? Tell us first.</h2></div>
+    <div class="stack body reveal d1">
+      <p>Email <a href="mailto:security@pursync.in">security@pursync.in</a> with the steps to reproduce it. We'll acknowledge your report and keep you updated until it is fixed.</p>
+      <p>Please don't access other people's data, disrupt the service or make the issue public before we have fixed it. We will not take legal action against good-faith research that follows these rules, and we're happy to credit researchers who want to be named.</p>
+    </div>
+  </div>
+</section>

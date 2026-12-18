@@ -1,0 +1,32 @@
+<!--
+title: Enquiry · Pursync
+description: Send Pursync an enquiry: your name, mobile, mail and purpose.
+nav: company
+sub: enquiry
+-->
+{{SUBNAV}}
+<section class="page-hero aurora tabpage">
+  <div class="orbs" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span></div>
+  <div class="wrap contact-top">
+    <p class="kicker">Enquiry</p>
+    <h1>Send us an enquiry.</h1>
+  </div>
+  <div class="wrap contact">
+    <div>
+      <p class="lede">Leave your details and tell us what it's about. We'll get back to you.</p>
+    </div>
+    <div>
+      <form class="form panel" data-contact data-endpoint="" data-mailto="hr@pursync.in" novalidate>
+        <div class="fields">
+          <div class="field full"><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
+          <div class="field"><label for="q-phone">Mobile</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required><span class="err" aria-live="polite"></span></div>
+          <div class="field"><label for="q-email">Mail</label><input id="q-email" name="email" type="email" autocomplete="email" required><span class="err" aria-live="polite"></span></div>
+          <div class="field full"><label for="q-detail">Purpose</label><textarea id="q-detail" name="detail" required></textarea><span class="err" aria-live="polite"></span></div>
+          <div class="hp" aria-hidden="true"><label for="q-web">Leave this empty</label><input id="q-web" name="website" tabindex="-1" autocomplete="off"></div>
+        </div>
+        <div class="form-foot"><button class="btn btn-primary" type="submit">Send enquiry</button></div>
+      </form>
+      <div class="form-status" role="status" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>
