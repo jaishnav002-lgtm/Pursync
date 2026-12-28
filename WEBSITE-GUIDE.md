@@ -9,7 +9,7 @@ Last updated: 18 December 2026 (includes the phone-number removal and the mobile
 
 ## 1. About the company and the site
 
-**Pursync Technologies Private Limited** is an **AI solutions company** in Hyderabad. It works with public offices and businesses.
+**Pursync Technologies Private Limited** is an **AI solutions company** based in Hyderabad. The site presents it as globally oriented: it works with businesses and public offices across industries and markets, so avoid Hyderabad-only wording in marketing text.
 
 - The **AI call receptionist** is the main product. It answers phone lines, handles routine requests on the call, and passes the rest to a person.
 - **Enterprise IT** is the second offering: AI-led IT services (LLMs, RAG, machine learning) plus cloud, networks and security.
@@ -52,9 +52,10 @@ The pages are built from `_src/pages/`. The menu is **Product · Use cases · En
 |---|---|---|
 | Home | `index.html` | Hero with "Play a call, with sound". A scroll-driven call that plays step by step (sound is optional and uses the browser's voice). The Without/With Pursync comparison. |
 | Product | `product.html` | The AI call receptionist: how it works, languages, rules, deployment. |
-| Use cases | `use-cases.html` | Example calls to listen to, an outcome strip, a "rush hour" chart (illustration only), and a comparison table. |
+| Use cases | `use-cases.html` | An outcome strip, a **"Browse every industry" section with 64 clickable industry cards**, a search box and category filter buttons (each card opens its industry page in the same tab), example calls to listen to, the rules demo and a comparison table. The "Rush hour" chart was removed on request. |
+| Industry pages (64) | `industry-<name>.html` | One page per industry, all built from the same template: text and buttons ("Get started" → Enquiry, "Book a demo") on the left, a photo on the right; then what Pursync handles, and "You stay in charge". See section 6. |
 | Enterprise IT | `enterprise.html` | AI-led IT: an AI section (LLMs, RAG, ML…), tools table, IT services. |
-| Trust | `trust.html` | Data handling, security, responsible disclosure (security@pursync.in). |
+| Trust | `trust.html` | Data handling and security. The "Responsible disclosure" section and the footer's "Report a security issue" link were removed on request. |
 | Certifications | `certifications.html` | ISO/IEC 27001:2022 and ISO 9001:2015. Reached from the footer badges and from Trust. It is not in the menu. |
 | Company › Careers | `careers.html` | "We have no openings right now." and the hr@pursync.in address. |
 | Company › About | `company.html` | The company intro, followed by "Build AI that people actually use." (bold, same font and size as the text under it), then Vision and Mission. Below that, the leadership (Sudhanjali Rayala first, then Sitaramraju Anisetti) and "What we work on" (four areas). |
@@ -72,10 +73,10 @@ The "Public sector" and "Leadership" pages were removed. `_redirects` sends thei
 
 ## 4. Contact details used on the site
 
-- Address: Flat 202, Sai Nirmansh Hi-Dreams, Pragathi Nagar, Hyderabad, Telangana 500090
+- Footer tagline: "AI-powered solutions for every sector" (it replaced "AI solutions for public offices and businesses").
+- Address (footer): Sai Nirmansh Hi-Dreams, Pragathi Nagar, Hyderabad, Telangana 500090. The Contact us page and the privacy notice still give the full address with Flat 202.
 - hr@pursync.in: Contact us, Enquiry form, Careers
 - sales@pursync.in: Book a demo form
-- security@pursync.in: Trust page (security issues)
 - privacy@pursync.in: Privacy notice
 
 **Open question:** the certificates spell the address "Sai Nirmans" and "Pragati Nagar", but the site says "Sai Nirmansh" and "Pragathi Nagar". Confirm which spelling is correct.
@@ -103,10 +104,13 @@ site/
       apple-touch-icon.png      phone home-screen icon
       share.jpg                 1200×630 preview for WhatsApp, LinkedIn etc.
       team/leader-1.jpg, leader-2.jpg   leader photos
+      industries/*.jpg          one photo per industry page (CC0, see section 9)
   _src/
     build.py                    builds every page: shared header, menu, footer, meta tags
     pages/*.html                PAGE CONTENT: edit these
     leadership.json             leaders' names, titles, photos, LinkedIn, bios
+    industries.json             the 64 industries: card text, page text, category, photo
+    industry-template.html      the layout shared by every industry page
 ```
 
 ### What `build.py` does
@@ -167,6 +171,7 @@ Fonts: Archivo (headings), IBM Plex Sans (text), IBM Plex Mono (small labels).
    - no numbers, prices or job posts have been added (see section 2)
 
 ### Common edits
+- **Change or add an industry:** edit `_src/industries.json`. Each entry has the card text (`name`, `card`, `list`), the page text (`heading`, `intro`, three `handles`), an icon name and a `photo` file in `assets/img/industries/`. The page layout is `_src/industry-template.html`, shared by all of them. Rebuild: the Use cases cards and the pages update together. New icons go in `ICONS` in `build.py`. Each entry also has a `category` key (for example `home`, `medical`, `transport`). The filter buttons and their labels come from `CATEGORIES` in `build.py`, and only categories that have at least one industry get a button. The search and filter script is the "use cases: industry search and category filter" section of `site.js`.
 - **Change a leader's details or photo:** edit `_src/leadership.json`; the cards appear in the order of the file. Put photos in `assets/img/team/`. Rebuild.
 - **Add a page:** create `_src/pages/newpage.html` with the comment block at the top, add it to `NAV` or `COMPANY` in `build.py` if it should be in the menu, and rebuild.
 - **Change the share preview image:** replace `assets/img/share.jpg` (1200×630, black background, logo in white + red), then raise the `?v=` number for `share.jpg` in `build.py` so WhatsApp and browsers fetch the new one. Do the same for the favicon (`?v=`).
@@ -201,9 +206,86 @@ npx wrangler pages deploy deploy --project-name pursync --branch main
 - Official vision and mission wording (the current text is a draft)
 - Final leadership designations, bios and LinkedIn links (the current bios are general placeholders)
 - Confirmation that the team can deliver everything listed on the Enterprise IT AI section
-- Make sure hr@, sales@, security@ and privacy@pursync.in all receive mail
+- Make sure hr@, sales@ and privacy@pursync.in all receive mail
 - Whether to use a form service so enquiries arrive directly
 - The address spelling (see section 4)
 - When to move pursync.in to this site (then change `SITE` in `build.py`)
 - The privacy notice should be reviewed by a legal adviser
 - ISO surveillance audits are due by 7 August 2027 and 7 August 2028
+
+---
+
+## 9. Photo sources (industry pages)
+
+All 64 photos in `assets/img/industries/` are free for commercial use, with no attribution required. All but one are from Burst (Shopify's free stock library, Burst licence). One (`utilities.jpg`) is from StockSnap (CC0, public domain). They were cropped to squares and compressed. They are stored on the site itself, not loaded from those services.
+
+| File | Source and licence | Original |
+|---|---|---|
+| `civic.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/an-expanse-of-city |
+| `hospitals.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/doctor-and-patient-in-a-doctor-s-office |
+| `utilities.jpg` | StockSnap, CC0 (via Openverse) | https://stocksnap.io/photo/electrician-electricity-5OFPE51CY7 |
+| `colleges.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/students-learn-in-sound-booth |
+| `government.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/business-sales-meeting |
+| `it.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/helping-senior-on-computer |
+| `legal.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/judge-gavel-and-law-books |
+| `finance.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/student-using-calculator |
+| `realestate.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/house-with-garage |
+| `home.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/handymans-apron |
+| `automotive.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/classic-car-speedometer |
+| `retail.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/a-man-in-denim-apron-smiles-for-the-camera |
+| `accounting-bookkeeping.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/businessman-uses-calculator |
+| `architects.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/pointing-to-blueprints |
+| `auto-repair.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/polished-vintage-car |
+| `carpentry.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/woodworker-using-handsaw-in-workshop |
+| `chiropractic.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/massage-therapist-working |
+| `cleaning.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/holding-bucket-of-cleaning-supplies |
+| `construction.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/worker-on-construction-site |
+| `contractors.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/construction-worker-holding-blueprints |
+| `couriers-delivery.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/receiving-shipping-box |
+| `dance-studios.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/dance-class-in-studio |
+| `daycare.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/toddler-hands-playing-with-colorful-blocks |
+| `education-enrichment.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/woman-teaching-group |
+| `electricians.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/spools-of-red-white-and-blue-wire |
+| `event-planners.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/table-set-for-a-dining-event-with-wine-glasses |
+| `financial-lenders.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/getting-business-finances-in-order |
+| `floor-installers.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/wooden-effect-tiles |
+| `florists.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/florist-display-through-glass-window |
+| `furniture-repair.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/woodworking-tools-laid-out-on-wood |
+| `painters.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/paint-cans |
+| `home-inspectors.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/bungalow-house-exterior |
+| `hvac.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/singular-air-conditioner-unit |
+| `insurance-agents.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/business-women-handshake |
+| `interior-design.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/grey-and-gold-living-room-interior-design |
+| `it-msp.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/network-server-switches |
+| `landscaping.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/person-pushing-lawn-mower |
+| `locksmiths.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/key-in-hand-unlocking-door |
+| `marketing-design.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/coworkers-brainstorming |
+| `media-entertainment.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/a-movie-clapper-board-film-roll-and-sprocket-wheel |
+| `mortgage-brokers.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/housing-loan |
+| `movers.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/boxes-in-the-process-of-being-packed |
+| `music-teachers.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/sitting-in-front-of-a-piano-keyboard |
+| `nanny-childcare.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/learning-to-read-with-mom |
+| `notary.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/writing-in-notebook-at-desk |
+| `party-rentals.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/party-decorations |
+| `pest-control.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/suburban-neighborhood-in-the-evening |
+| `photography.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/photographer-holding-camera |
+| `plumbing.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/bathroom-sink-faucet |
+| `pool-services.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/rain-falls-on-clean-pool-and-deck |
+| `print-shops.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/shipping-labels |
+| `public-relations.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/woman-adjusts-microphone |
+| `refinishing.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/wood-curls-on-a-hand-plane |
+| `roofing.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/old-shingles |
+| `social-media-marketing.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/social-media-on-cell-phone |
+| `software-saas.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/developer-team-coding-javascript |
+| `solar-energy.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/wind-turbine-s-used-to-create-energy |
+| `staffing-agencies.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/group-job-interview |
+| `taxi-services.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/new-york-city-yellow-taxi |
+| `travel-agencies.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/travel-flatlay |
+| `trucking-logistics.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/shipping-containers-in-yard |
+| `tutoring.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/study-group |
+| `veterinary.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/pet-and-owner-on-fall-walk |
+| `wedding-planning.jpg` | Burst (Shopify), free licence | https://www.shopify.com/stock-photos/photos/a-wedding-venue-under-the-tent |
+
+**To replace one:** put a new photo in `assets/img/industries/` (square, about 1200 × 1200 px, JPEG under 300 KB), set its `photo` and `alt` in `_src/industries.json`, and rebuild. Don't use the same photo on two industry pages.
+
+Some photos are stand-ins, because Burst had no suitable free photo of the trade itself: `automotive.jpg` and `auto-repair.jpg` (cars, not a technician at work), `electricians.jpg` (wire spools), `plumbing.jpg` (a tap), `painters.jpg` (paint tins), `pest-control.jpg` (homes at dusk), `print-shops.jpg` (printed labels), `solar-energy.jpg` (a wind turbine, not solar panels), `veterinary.jpg` (a dog on a walk, not a clinic), `notary.jpg` (writing at a desk) and `roofing.jpg` (shingles, no roofer). Replace them when better photos are available.

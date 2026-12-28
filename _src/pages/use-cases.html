@@ -1,6 +1,6 @@
 <!--
 title: Use cases · Pursync
-description: Where an AI call receptionist helps: municipal helplines, hospitals, electricity and water, colleges, government departments and IT helpdesks.
+description: Where an AI call receptionist helps, industry by industry: public services, healthcare, home services, finance, education, retail, logistics and more.
 nav: usecases
 -->
 <section class="page-hero aurora">
@@ -19,33 +19,20 @@ nav: usecases
 
 <section class="section">
   <div class="wrap">
-    <div class="tiles">
-      <div class="tile reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><h3>Municipal services</h3><p>Citizens calling about tax, water, certificates and complaints.</p><ul><li>Payment and receipt status</li><li>Certificate applications</li><li>Complaints with a reference</li></ul></div>
-      <div class="tile reveal d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 8v8M8 12h8"/></svg></span><h3>Hospitals and clinics</h3><p>Patients booking, moving and asking about appointments.</p><ul><li>Book, move or cancel</li><li>Doctor timings and departments</li><li>Urgent calls straight to staff</li></ul></div>
-      <div class="tile reveal d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><h3>Electricity and water</h3><p>Outage reports and billing questions that all arrive at once.</p><ul><li>Outage and fault reports</li><li>Bill and payment questions</li><li>New connection status</li></ul></div>
-      <div class="tile reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><h3>Colleges and admissions</h3><p>Students and parents asking the same questions every season.</p><ul><li>Admission dates and documents</li><li>Fee questions</li><li>Application status</li></ul></div>
-      <div class="tile reveal d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M8 21v-8M12 21v-8M16 21v-8M3 21h18"/></svg></span><h3>Government departments</h3><p>Helplines for schemes, licences and public services.</p><ul><li>Scheme eligibility and documents</li><li>Licence and permit status</li><li>Officer callbacks</li></ul></div>
-      <div class="tile reveal d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg></span><h3>IT helpdesks</h3><p>Staff calling about passwords, access and things that stopped working.</p><ul><li>Password and access requests</li><li>Ticket creation and status</li><li>Outages escalated to engineers</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="rush">
-  <div class="wrap">
     <div class="head reveal">
-      <div><p class="kicker">Rush hour</p><h2>Every phone line has its own busy time.</h2></div>
-      <p class="body">Pick a sector and follow its day. The red hours are the ones when the office is closed and the phone still rings.</p>
+      <div><p class="kicker">Industries</p><h2>Browse every industry.</h2></div>
+      <p class="body">The same AI call receptionist, set up for the way your business works. Search by name or filter by category to find yours.</p>
     </div>
-    <div class="rush reveal" data-rush>
-      <div class="rush-tabs" role="tablist" aria-label="Choose a sector"></div>
-      <div class="rush-panel" role="tabpanel" aria-live="off">
-        <div class="rush-top"><div><h3></h3><p class="rush-p"></p></div><blockquote><span>Pursync says</span><p></p></blockquote></div>
-        <div class="rush-chart" role="img"></div>
-        <div class="rush-axis" aria-hidden="true"><span>12 am</span><span>6 am</span><span>12 pm</span><span>6 pm</span><span>12 am</span></div>
-        <p class="rush-key"><span><i></i>Office open</span><span><i class="r"></i>Office closed, Pursync still answers</span><em>Illustration, not real data</em></p>
-        <ul class="rush-out"></ul>
-      </div>
+    <div class="ind-filter reveal" data-ind-filter>
+      <label class="ind-search"><span class="sr-only">Search industries</span><input type="search" placeholder="Search industries" autocomplete="off"></label>
+      <p class="ind-count" aria-live="polite"><span>{{INDUSTRY_COUNT}}</span> industries</p>
+      <div class="tabs ind-cats" role="group" aria-label="Filter by category">{{INDUSTRY_FILTERS}}</div>
     </div>
+    <!-- Cards come from _src/industries.json; each opens its own industry page. -->
+    <div class="tiles" data-ind-tiles>
+{{INDUSTRY_CARDS}}
+    </div>
+    <p class="ind-none" hidden>No industry matches that search. <a href="enquiry.html">Tell us about yours</a> and we'll show you how Pursync would work for it.</p>
   </div>
 </section>
 

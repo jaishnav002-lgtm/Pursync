@@ -1,0 +1,1922 @@
+[
+  {
+    "slug": "civic-public-services",
+    "name": "Civic & Public Services",
+    "category": "public",
+    "icon": "civic",
+    "card": "Citizens calling about tax, water, certificates and complaints.",
+    "list": [
+      "Payment and receipt status",
+      "Certificate applications",
+      "Complaints with a reference"
+    ],
+    "heading": "AI Receptionist Services for Civic & Public Services",
+    "intro": "Pursync helps civic bodies and public service offices answer citizens' calls, share payment and application status, register complaints with a reference number, and pass anything that needs an officer to the right desk.",
+    "handles": [
+      [
+        "Payments and receipts",
+        "Callers can check whether a tax or bill payment has gone through and have the receipt sent to their phone."
+      ],
+      [
+        "Certificates and applications",
+        "Pursync explains the documents needed and shares the status of an application already submitted."
+      ],
+      [
+        "Complaints with a reference",
+        "Each complaint is recorded with the caller's details and location, and the caller gets a reference number."
+      ]
+    ],
+    "photo": "civic.jpg",
+    "alt": "An aerial view of a city"
+  },
+  {
+    "slug": "hospitals-clinics",
+    "name": "Hospitals and clinics",
+    "category": "medical",
+    "icon": "hospital",
+    "card": "Patients booking, moving and asking about appointments.",
+    "list": [
+      "Book, move or cancel",
+      "Doctor timings and departments",
+      "Urgent calls straight to staff"
+    ],
+    "heading": "AI Receptionist Services for Hospitals & Clinics",
+    "intro": "Pursync helps hospitals and clinics answer patients' calls, book and move appointments, share doctor timings, and put urgent calls straight through to your staff.",
+    "handles": [
+      [
+        "Appointments",
+        "Patients can book, move or cancel an appointment in a single call, without waiting on hold."
+      ],
+      [
+        "Timings and departments",
+        "Pursync answers everyday questions about doctor timings, departments and visiting hours."
+      ],
+      [
+        "Urgent calls to staff",
+        "Anything urgent or medical is passed to a person straight away. Pursync does not give medical advice."
+      ]
+    ],
+    "photo": "hospitals.jpg",
+    "alt": "A doctor talking with a patient"
+  },
+  {
+    "slug": "electricity-water",
+    "name": "Electricity and water",
+    "category": "public",
+    "icon": "utility",
+    "card": "Outage reports and billing questions that all arrive at once.",
+    "list": [
+      "Outage and fault reports",
+      "Bill and payment questions",
+      "New connection status"
+    ],
+    "heading": "AI Receptionist Services for Electricity & Water Utilities",
+    "intro": "Pursync helps electricity and water providers take outage and fault reports, answer billing questions and share connection status, even when hundreds of people call at the same moment.",
+    "handles": [
+      [
+        "Outage and fault reports",
+        "Each report is recorded with the location, so your field team sees where problems are building up."
+      ],
+      [
+        "Bills and payments",
+        "Callers can ask about a bill or check that a payment has been received."
+      ],
+      [
+        "New connections",
+        "Applicants can check the status of a new connection without calling the office again and again."
+      ]
+    ],
+    "photo": "utilities.jpg",
+    "alt": "An electrician working on a distribution panel"
+  },
+  {
+    "slug": "colleges-admissions",
+    "name": "Colleges and admissions",
+    "category": "education",
+    "icon": "college",
+    "card": "Students and parents asking the same questions every season.",
+    "list": [
+      "Admission dates and documents",
+      "Fee questions",
+      "Application status"
+    ],
+    "heading": "AI Receptionist Services for Colleges & Admissions Teams",
+    "intro": "Pursync helps colleges and admissions teams answer students' and parents' calls about dates, documents, fees and application status, so staff can focus on the cases that need them.",
+    "handles": [
+      [
+        "Dates and documents",
+        "Pursync shares admission dates, eligibility and the documents to bring, in the caller's language."
+      ],
+      [
+        "Fee questions",
+        "Everyday questions about fees and payment dates are answered on the call."
+      ],
+      [
+        "Application status",
+        "Applicants can check where their application stands, and anything unusual goes to your admissions team."
+      ]
+    ],
+    "photo": "colleges.jpg",
+    "alt": "Students working together at a computer"
+  },
+  {
+    "slug": "government-departments",
+    "name": "Government departments",
+    "category": "public",
+    "icon": "government",
+    "card": "Helplines for schemes, licences and public services.",
+    "list": [
+      "Scheme eligibility and documents",
+      "Licence and permit status",
+      "Officer callbacks"
+    ],
+    "heading": "AI Receptionist Services for Government Departments",
+    "intro": "Pursync helps government departments run helplines for schemes, licences and permits: it explains eligibility, shares application status, and books a callback from an officer when a case needs one.",
+    "handles": [
+      [
+        "Schemes and eligibility",
+        "Callers learn who can apply for a scheme and which documents they need."
+      ],
+      [
+        "Licences and permits",
+        "Applicants can check the status of a licence or permit already applied for."
+      ],
+      [
+        "Officer callbacks",
+        "When a case needs an officer, Pursync books a callback and passes on a short summary."
+      ]
+    ],
+    "photo": "government.jpg",
+    "alt": "Colleagues reviewing documents at a meeting"
+  },
+  {
+    "slug": "it-helpdesks",
+    "name": "IT helpdesks",
+    "category": "it",
+    "icon": "it",
+    "card": "Staff calling about passwords, access and things that stopped working.",
+    "list": [
+      "Password and access requests",
+      "Ticket creation and status",
+      "Outages escalated to engineers"
+    ],
+    "heading": "AI Receptionist Services for IT Helpdesks",
+    "intro": "Pursync helps IT helpdesks handle staff calls about passwords, access and problems with their systems: it raises and updates tickets, and escalates outages to your engineers.",
+    "handles": [
+      [
+        "Password and access requests",
+        "Requests are recorded with the right details and follow the approval steps your team sets."
+      ],
+      [
+        "Tickets",
+        "Pursync raises a ticket during the call and can share the status of an existing one."
+      ],
+      [
+        "Outages to engineers",
+        "When several people report the same problem, it goes to an engineer straight away."
+      ]
+    ],
+    "photo": "it.jpg",
+    "alt": "A support engineer helping a colleague on a laptop"
+  },
+  {
+    "slug": "legal-professional-services",
+    "name": "Legal & Professional Services",
+    "category": "legal",
+    "icon": "legal",
+    "card": "Firms taking new-client calls while their people are with clients.",
+    "list": [
+      "Client enquiries and consultations",
+      "New client details collected",
+      "Appointment and follow-up requests"
+    ],
+    "heading": "AI Receptionist Services for Legal & Professional Firms",
+    "intro": "Pursync helps law firms and professional practices answer client enquiries, collect new clients' details, and take consultation and follow-up requests, so no new client is lost while your team is busy.",
+    "handles": [
+      [
+        "Client enquiries",
+        "Pursync answers general questions about your practice and takes consultation requests."
+      ],
+      [
+        "New client details",
+        "It collects the caller's name, contact details and what the matter is about, ready for your team."
+      ],
+      [
+        "Appointments and follow-ups",
+        "Callers can request an appointment or a follow-up call. Pursync does not give legal advice."
+      ]
+    ],
+    "photo": "legal.jpg",
+    "alt": "A gavel and law books"
+  },
+  {
+    "slug": "finance-accounting",
+    "name": "Finance & Accounting",
+    "category": "finance",
+    "icon": "finance",
+    "card": "Practices answering clients' calls in the busiest weeks of the year.",
+    "list": [
+      "Accounting and tax enquiries",
+      "Client onboarding details",
+      "Consultation requests"
+    ],
+    "heading": "AI Receptionist Services for Accounting & Finance Firms",
+    "intro": "Pursync helps accounting and finance teams manage incoming calls, capture client requirements, respond to routine enquiries, and route important requests to the right team members.",
+    "handles": [
+      [
+        "Accounting and tax enquiries",
+        "Routine questions about your services, documents and deadlines are answered on the call."
+      ],
+      [
+        "Client onboarding",
+        "Pursync collects a new client's details and requirements so your team can start straight away."
+      ],
+      [
+        "Consultations",
+        "Callers can request a consultation or appointment, and urgent matters go to the right person."
+      ]
+    ],
+    "photo": "finance.jpg",
+    "alt": "A person working with a calculator and documents"
+  },
+  {
+    "slug": "real-estate-property-management",
+    "name": "Real Estate & Property Management",
+    "category": "realestate",
+    "icon": "realestate",
+    "card": "Agents and property managers handling buyers, tenants and repairs.",
+    "list": [
+      "Property and viewing enquiries",
+      "Tenant and maintenance requests",
+      "Lead details captured"
+    ],
+    "heading": "AI Receptionist Services for Real Estate & Property Management",
+    "intro": "Pursync helps real estate agencies and property managers answer property enquiries, take viewing requests, log tenants' maintenance requests and capture every lead's details for your team.",
+    "handles": [
+      [
+        "Property enquiries and viewings",
+        "Callers can ask about a listed property and request a viewing at a time that suits them."
+      ],
+      [
+        "Tenant and maintenance requests",
+        "Repair and maintenance requests are recorded with the address and details, and urgent ones are flagged."
+      ],
+      [
+        "Lead details",
+        "Every enquiry is captured with the caller's details and what they are looking for."
+      ]
+    ],
+    "photo": "realestate.jpg",
+    "alt": "A family house with a garage"
+  },
+  {
+    "slug": "home-services-repairs",
+    "name": "Home Services & Repairs",
+    "category": "home",
+    "icon": "home",
+    "card": "Repair businesses that miss jobs while the team is out on site.",
+    "list": [
+      "Service and repair enquiries",
+      "Urgent jobs flagged straight away",
+      "Customer and job details"
+    ],
+    "heading": "AI Receptionist Services for Home Services & Repair Businesses",
+    "intro": "Pursync helps plumbers, electricians and other repair businesses answer every call while the team is on site: it takes service requests, flags urgent jobs and collects the details your technicians need.",
+    "handles": [
+      [
+        "Service and repair enquiries",
+        "Pursync answers questions about the services you offer and takes the job request."
+      ],
+      [
+        "Urgent jobs",
+        "Emergencies such as leaks or power failures are passed to your on-call person straight away."
+      ],
+      [
+        "Job details",
+        "It records the customer's address, contact details and what needs fixing, ready for the visit."
+      ]
+    ],
+    "photo": "home.jpg",
+    "alt": "A tradesperson wearing a tool apron"
+  },
+  {
+    "slug": "automotive-dealerships",
+    "name": "Automotive & Dealerships",
+    "category": "auto",
+    "icon": "auto",
+    "card": "Showrooms and service centres juggling sales and service calls.",
+    "list": [
+      "Vehicle sales enquiries",
+      "Service and repair bookings",
+      "Customer and vehicle details"
+    ],
+    "heading": "AI Receptionist Services for Automotive Businesses",
+    "intro": "Pursync helps automotive businesses manage vehicle enquiries, capture service requests, handle routine customer questions, and direct callers to the appropriate team.",
+    "handles": [
+      [
+        "Vehicle sales enquiries",
+        "Callers can ask about models and test drives, and their details go to your sales team."
+      ],
+      [
+        "Service and repair appointments",
+        "Customers can request a service or repair slot without waiting for the front desk."
+      ],
+      [
+        "Customer and vehicle details",
+        "Pursync records the customer's details and vehicle information before your team picks up the job."
+      ]
+    ],
+    "photo": "automotive.jpg",
+    "alt": "A car's steering wheel and dashboard"
+  },
+  {
+    "slug": "retail-ecommerce",
+    "name": "Retail & E-commerce",
+    "category": "retail",
+    "icon": "retail",
+    "card": "Shops and online stores answering the same order questions all day.",
+    "list": [
+      "Product and order enquiries",
+      "Delivery and return questions",
+      "Support requests logged"
+    ],
+    "heading": "AI Receptionist Services for Retail & E-commerce",
+    "intro": "Pursync helps shops and online stores answer product and order enquiries, explain delivery and return policies, and log support requests for your team to follow up.",
+    "handles": [
+      [
+        "Product and order enquiries",
+        "Pursync answers product questions and, where it is connected to your order system, shares an order's status."
+      ],
+      [
+        "Deliveries and returns",
+        "Callers hear your delivery and return policies and can start a return request."
+      ],
+      [
+        "Support requests",
+        "Problems that need a person are logged with the details and passed to your support team."
+      ]
+    ],
+    "photo": "retail.jpg",
+    "alt": "A shop owner in a clothing store"
+  },
+  {
+    "slug": "accounting-bookkeeping",
+    "name": "Accounting & Bookkeeping",
+    "category": "finance",
+    "icon": "finance",
+    "card": "Bookkeepers fielding client calls between month-end closes.",
+    "list": [
+      "New client enquiries",
+      "Document and deadline questions",
+      "Calls passed to the right accountant"
+    ],
+    "heading": "AI Receptionist Services for Accounting & Bookkeeping Practices",
+    "intro": "Pursync helps accounting and bookkeeping practices answer client calls, take new-client details, answer questions about documents and deadlines, and pass anything that needs an accountant to the right person.",
+    "handles": [
+      [
+        "New client enquiries",
+        "Pursync explains the services you offer, records the caller's business details and books a first meeting."
+      ],
+      [
+        "Documents and deadlines",
+        "Callers can ask which documents you need and by when, and get a reminder by SMS."
+      ],
+      [
+        "The right accountant",
+        "Questions about a client's own books are passed to their accountant with a short summary."
+      ]
+    ],
+    "photo": "accounting-bookkeeping.jpg",
+    "alt": "A person working with a laptop and a calculator"
+  },
+  {
+    "slug": "architects",
+    "name": "Architects",
+    "category": "construction",
+    "icon": "construction",
+    "card": "Studios taking project enquiries while the team is drawing or on site.",
+    "list": [
+      "New project enquiries",
+      "Meeting and site visit requests",
+      "Client questions passed to the team"
+    ],
+    "heading": "AI Receptionist Services for Architects",
+    "intro": "Pursync helps architecture studios answer every call, take the details of new projects, arrange first meetings and site visits, and pass client questions about live projects to the right architect.",
+    "handles": [
+      [
+        "New project enquiries",
+        "It records the project type, location, size and timeline, so your team can follow up prepared."
+      ],
+      [
+        "Meetings and site visits",
+        "Pursync offers available times and books the first meeting or site visit."
+      ],
+      [
+        "Existing clients",
+        "Questions about a live project go to the architect in charge, with a summary on screen."
+      ]
+    ],
+    "photo": "architects.jpg",
+    "alt": "A hand resting on architectural drawings"
+  },
+  {
+    "slug": "auto-repair",
+    "name": "Auto Repair Shops",
+    "category": "auto",
+    "icon": "auto",
+    "card": "Workshops that can't stop work under a car to answer the phone.",
+    "list": [
+      "Service and repair bookings",
+      "Repair status updates",
+      "Vehicle and fault details"
+    ],
+    "heading": "AI Receptionist Services for Auto Repair Shops",
+    "intro": "Pursync helps car repair workshops answer calls while mechanics work, book services and repairs, share the status of a vehicle in the workshop, and record the fault before the car arrives.",
+    "handles": [
+      [
+        "Bookings",
+        "Pursync books services and repairs into free slots and confirms them by SMS."
+      ],
+      [
+        "Repair status",
+        "Customers can ask whether their vehicle is ready without interrupting your mechanics."
+      ],
+      [
+        "Vehicle and fault details",
+        "It records the make, model, registration and what the customer has noticed."
+      ]
+    ],
+    "photo": "auto-repair.jpg",
+    "alt": "The front of a polished classic car"
+  },
+  {
+    "slug": "carpentry",
+    "name": "Carpentry",
+    "category": "construction",
+    "icon": "construction",
+    "card": "Carpenters who miss new jobs while their hands are full.",
+    "list": [
+      "Job and quote requests",
+      "Measurement visit bookings",
+      "Customer and job details"
+    ],
+    "heading": "AI Receptionist Services for Carpentry & Joinery Businesses",
+    "intro": "Pursync helps carpenters and joinery businesses answer calls while they work, take quote requests, book measurement visits, and record the details of each job.",
+    "handles": [
+      [
+        "Quote requests",
+        "It asks what needs making or fixing, the size of the job and the timeline."
+      ],
+      [
+        "Measurement visits",
+        "Pursync books a visit at a time that suits both the customer and your schedule."
+      ],
+      [
+        "Job details",
+        "The customer's address and contact details are saved with the job, ready for your visit."
+      ]
+    ],
+    "photo": "carpentry.jpg",
+    "alt": "A woodworker cutting timber with a handsaw"
+  },
+  {
+    "slug": "chiropractic",
+    "name": "Chiropractic Clinics",
+    "category": "medical",
+    "icon": "hospital",
+    "card": "Clinics booking and moving appointments between treatments.",
+    "list": [
+      "Book, move or cancel",
+      "New patient questions",
+      "Clinical questions passed to staff"
+    ],
+    "heading": "AI Receptionist Services for Chiropractic Clinics",
+    "intro": "Pursync helps chiropractic clinics answer calls during treatments, book and move appointments, answer new patients' common questions, and pass anything clinical to your staff.",
+    "handles": [
+      [
+        "Appointments",
+        "Patients can book, move or cancel an appointment and get a confirmation by SMS."
+      ],
+      [
+        "New patients",
+        "Pursync explains what to expect on a first visit, what to bring and your opening hours."
+      ],
+      [
+        "Clinical questions",
+        "Questions about pain, injuries or treatment go straight to your team. The AI never answers them."
+      ]
+    ],
+    "photo": "chiropractic.jpg",
+    "alt": "A therapist treating a patient in a clinic"
+  },
+  {
+    "slug": "cleaning",
+    "name": "Cleaning Companies",
+    "category": "home",
+    "icon": "home",
+    "card": "Cleaning businesses booking jobs while their teams are out.",
+    "list": [
+      "Quotes and bookings",
+      "Regular cleans moved or paused",
+      "Special requests noted"
+    ],
+    "heading": "AI Receptionist Services for Cleaning Companies",
+    "intro": "Pursync helps home and commercial cleaning companies answer every call, take quote requests, book and move cleans, and note the details your team needs for each visit.",
+    "handles": [
+      [
+        "Quotes and bookings",
+        "It asks about the size of the space, the type of clean and the preferred day."
+      ],
+      [
+        "Changes to regular cleans",
+        "Customers can move, skip or pause a regular clean without waiting for a callback."
+      ],
+      [
+        "Access and special requests",
+        "Pets, keys, parking and anything else your team should know is saved with the booking."
+      ]
+    ],
+    "photo": "cleaning.jpg",
+    "alt": "A cleaner holding a bucket of cleaning supplies"
+  },
+  {
+    "slug": "construction",
+    "name": "Construction & Building",
+    "category": "construction",
+    "icon": "construction",
+    "card": "Builders handling client, supplier and site calls at once.",
+    "list": [
+      "New project enquiries",
+      "Site visit requests",
+      "Supplier and subcontractor calls routed"
+    ],
+    "heading": "AI Receptionist Services for Construction & Building Companies",
+    "intro": "Pursync helps construction and building companies answer calls from new clients, suppliers and subcontractors, take project details, book site visits, and route each call to the right person.",
+    "handles": [
+      [
+        "Project enquiries",
+        "Pursync records the type of build, location, budget range and timeline."
+      ],
+      [
+        "Site visits",
+        "It arranges a time for an estimator or project manager to visit."
+      ],
+      [
+        "Calls to the right person",
+        "Suppliers and subcontractors are passed to the site or office contact they need."
+      ]
+    ],
+    "photo": "construction.jpg",
+    "alt": "A builder in a hard hat on a construction site"
+  },
+  {
+    "slug": "contractors",
+    "name": "Contractors",
+    "category": "construction",
+    "icon": "construction",
+    "card": "General contractors who are on site when the next job calls.",
+    "list": [
+      "Job enquiries and estimates",
+      "Estimate visit bookings",
+      "Urgent issues flagged"
+    ],
+    "heading": "AI Receptionist Services for Contractors",
+    "intro": "Pursync helps contractors answer calls while they are on site, take job enquiries, book estimate visits, and flag urgent problems to the person on call.",
+    "handles": [
+      [
+        "Job enquiries",
+        "It asks about the work needed, the property and when the customer wants it done."
+      ],
+      [
+        "Estimate visits",
+        "Pursync books a visit into your calendar and sends the customer a confirmation."
+      ],
+      [
+        "Urgent problems",
+        "Calls about safety issues or damage on an active job go straight to your team."
+      ]
+    ],
+    "photo": "contractors.jpg",
+    "alt": "A contractor in a hard hat reading plans on site"
+  },
+  {
+    "slug": "couriers-delivery",
+    "name": "Couriers & Delivery",
+    "category": "transport",
+    "icon": "transport",
+    "card": "Delivery firms answering \"where is my parcel?\" all day.",
+    "list": [
+      "Delivery status",
+      "Pickup bookings",
+      "Missed deliveries rearranged"
+    ],
+    "heading": "AI Receptionist Services for Courier & Delivery Companies",
+    "intro": "Pursync helps courier and delivery companies answer tracking calls, book pickups, rearrange missed deliveries, and pass complaints and damaged-parcel reports to your team.",
+    "handles": [
+      [
+        "Delivery status",
+        "Callers give their tracking number and hear where their parcel is and when it should arrive."
+      ],
+      [
+        "Pickups",
+        "Pursync books a pickup and records the address, parcel size and contact details."
+      ],
+      [
+        "Missed deliveries and complaints",
+        "It rearranges a missed delivery, and passes lost or damaged parcels to your team."
+      ]
+    ],
+    "photo": "couriers-delivery.jpg",
+    "alt": "A courier handing over a parcel"
+  },
+  {
+    "slug": "dance-studios",
+    "name": "Dance Studios",
+    "category": "education",
+    "icon": "education",
+    "card": "Studios answering class questions while lessons are running.",
+    "list": [
+      "Class times and levels",
+      "Trial class bookings",
+      "Fee and timetable questions"
+    ],
+    "heading": "AI Receptionist Services for Dance Studios",
+    "intro": "Pursync helps dance studios answer calls during classes, explain class times and levels, book trial classes, and answer common questions about fees and timetables.",
+    "handles": [
+      [
+        "Classes and levels",
+        "Pursync explains which classes suit the caller's age and experience, and when they run."
+      ],
+      [
+        "Trial classes",
+        "It books a trial class and sends the details by SMS."
+      ],
+      [
+        "Fees and timetables",
+        "Common questions about fees, holidays and timetable changes are answered on the spot."
+      ]
+    ],
+    "photo": "dance-studios.jpg",
+    "alt": "A dance class in a studio"
+  },
+  {
+    "slug": "daycare",
+    "name": "Daycare Centres",
+    "category": "education",
+    "icon": "education",
+    "card": "Centres answering parents' calls while caring for children.",
+    "list": [
+      "Admission enquiries and visits",
+      "Timing and fee questions",
+      "Messages passed to staff"
+    ],
+    "heading": "AI Receptionist Services for Daycare Centres",
+    "intro": "Pursync helps daycare centres answer parents' calls, explain admissions and timings, book visits to the centre, and pass messages about a child to the right staff member.",
+    "handles": [
+      [
+        "Admissions and visits",
+        "It explains age groups, availability and documents, and books a visit to the centre."
+      ],
+      [
+        "Common questions",
+        "Timings, holidays, meals and fees are answered without taking staff away from the children."
+      ],
+      [
+        "Messages about a child",
+        "Absences, pickups and concerns are passed to the right staff member straight away."
+      ]
+    ],
+    "photo": "daycare.jpg",
+    "alt": "A child playing with colourful blocks"
+  },
+  {
+    "slug": "education-enrichment",
+    "name": "Education & Enrichment",
+    "category": "education",
+    "icon": "education",
+    "card": "Coaching centres and programmes answering enquiries all season.",
+    "list": [
+      "Course and batch enquiries",
+      "Demo class bookings",
+      "Enrolment details"
+    ],
+    "heading": "AI Receptionist Services for Education & Enrichment Programmes",
+    "intro": "Pursync helps coaching centres, enrichment programmes and academies answer enquiries, explain courses and batches, book demo classes, and take enrolment details.",
+    "handles": [
+      [
+        "Courses and batches",
+        "Pursync explains what each course covers, who it suits and when batches start."
+      ],
+      [
+        "Demo classes",
+        "It books a demo class and sends the time and place by SMS."
+      ],
+      [
+        "Enrolment details",
+        "It takes the student's details and passes them to your admissions team."
+      ]
+    ],
+    "photo": "education-enrichment.jpg",
+    "alt": "A teacher leading a small class"
+  },
+  {
+    "slug": "electricians",
+    "name": "Electricians",
+    "category": "home",
+    "icon": "utility",
+    "card": "Electricians who miss calls while working on a job.",
+    "list": [
+      "Job and quote requests",
+      "Emergency faults flagged",
+      "Visit bookings"
+    ],
+    "heading": "AI Receptionist Services for Electricians",
+    "intro": "Pursync helps electricians answer calls while they work, take job requests, book visits, and pass emergency faults to the person on call straight away.",
+    "handles": [
+      [
+        "Job requests",
+        "It records the work needed, the property type and the customer's address."
+      ],
+      [
+        "Emergencies",
+        "Sparks, burning smells or a total power loss are passed to your on-call electrician straight away."
+      ],
+      [
+        "Visits",
+        "Pursync books a visit into your schedule and confirms it by SMS."
+      ]
+    ],
+    "photo": "electricians.jpg",
+    "alt": "Spools of electrical wire"
+  },
+  {
+    "slug": "event-planners",
+    "name": "Event Planners",
+    "category": "lifestyle",
+    "icon": "events",
+    "card": "Planners taking enquiries while running someone else's event.",
+    "list": [
+      "New event enquiries",
+      "Consultation bookings",
+      "Client questions passed on"
+    ],
+    "heading": "AI Receptionist Services for Event Planners & Coordinators",
+    "intro": "Pursync helps event planners and coordinators answer calls while they are at an event, take the details of new enquiries, book consultations, and pass client questions to the right planner.",
+    "handles": [
+      [
+        "New enquiries",
+        "It records the event type, date, guest numbers, venue and budget range."
+      ],
+      [
+        "Consultations",
+        "Pursync books a first call or meeting at a time that suits the client."
+      ],
+      [
+        "Existing clients",
+        "Questions about a booked event go to the planner in charge, with a summary."
+      ]
+    ],
+    "photo": "event-planners.jpg",
+    "alt": "Tables set for an event"
+  },
+  {
+    "slug": "financial-lenders",
+    "name": "Financial Lenders",
+    "category": "finance",
+    "icon": "finance",
+    "card": "Lenders answering loan questions and application status calls.",
+    "list": [
+      "Loan product questions",
+      "Application status",
+      "Applicant details collected"
+    ],
+    "heading": "AI Receptionist Services for Financial Lenders",
+    "intro": "Pursync helps lenders answer calls about loan products, share the status of an application, collect applicant details, and pass anything that needs a loan officer to the right person.",
+    "handles": [
+      [
+        "Loan questions",
+        "Pursync explains the loans you offer, who is eligible and the documents needed."
+      ],
+      [
+        "Application status",
+        "Applicants are verified and told where their application stands."
+      ],
+      [
+        "Loan officers",
+        "Requests that need a decision or advice go to a loan officer with a summary."
+      ]
+    ],
+    "photo": "financial-lenders.jpg",
+    "alt": "Financial papers, a calculator and a laptop on a desk"
+  },
+  {
+    "slug": "floor-installers",
+    "name": "Floor Installers",
+    "category": "construction",
+    "icon": "construction",
+    "card": "Flooring businesses booking measures while fitters are on the job.",
+    "list": [
+      "Quote and measure requests",
+      "Installation scheduling",
+      "Material and timing questions"
+    ],
+    "heading": "AI Receptionist Services for Floor Installers",
+    "intro": "Pursync helps floor installers answer calls while fitters work, take quote requests, book measuring visits and installations, and answer common questions about materials and timing.",
+    "handles": [
+      [
+        "Quotes and measures",
+        "It records the rooms, floor area and type of flooring the customer wants."
+      ],
+      [
+        "Installations",
+        "Pursync books or moves installation dates and confirms them by SMS."
+      ],
+      [
+        "Common questions",
+        "Questions about preparation, drying times and how long a job takes are answered on the call."
+      ]
+    ],
+    "photo": "floor-installers.jpg",
+    "alt": "A chevron-pattern wooden floor"
+  },
+  {
+    "slug": "florists",
+    "name": "Florists",
+    "category": "retail",
+    "icon": "retail",
+    "card": "Flower shops taking orders while arranging the last one.",
+    "list": [
+      "Orders for delivery or collection",
+      "Delivery status",
+      "Wedding and event enquiries"
+    ],
+    "heading": "AI Receptionist Services for Florists",
+    "intro": "Pursync helps florists answer calls while they work, take orders for delivery or collection, share delivery status, and pass wedding and event enquiries to your team.",
+    "handles": [
+      [
+        "Orders",
+        "It takes the order, the card message, the delivery address and the date."
+      ],
+      [
+        "Delivery status",
+        "Customers can check whether their flowers have been delivered."
+      ],
+      [
+        "Weddings and events",
+        "Larger enquiries are recorded with the date and details and passed to your team."
+      ]
+    ],
+    "photo": "florists.jpg",
+    "alt": "Fresh flowers on display in a florist's shop"
+  },
+  {
+    "slug": "furniture-repair",
+    "name": "Furniture Repair",
+    "category": "home",
+    "icon": "home",
+    "card": "Workshops taking repair requests while restoring a piece.",
+    "list": [
+      "Repair and restoration enquiries",
+      "Collection and visit bookings",
+      "Job status"
+    ],
+    "heading": "AI Receptionist Services for Furniture Repair & Restoration",
+    "intro": "Pursync helps furniture repair and restoration businesses answer calls, take repair requests, book collections or home visits, and update customers on the status of their piece.",
+    "handles": [
+      [
+        "Repair requests",
+        "It records the type of furniture, the damage and what the customer wants done."
+      ],
+      [
+        "Collections and visits",
+        "Pursync books a collection or a visit to assess the piece."
+      ],
+      [
+        "Job status",
+        "Customers can ask when their furniture will be ready."
+      ]
+    ],
+    "photo": "furniture-repair.jpg",
+    "alt": "Woodworking hand tools laid out on a bench"
+  },
+  {
+    "slug": "painters",
+    "name": "Home & Commercial Painters",
+    "category": "home",
+    "icon": "home",
+    "card": "Painting businesses missing quotes while crews are on site.",
+    "list": [
+      "Quote requests",
+      "Site visit bookings",
+      "Job scheduling"
+    ],
+    "heading": "AI Receptionist Services for Home & Commercial Painters",
+    "intro": "Pursync helps home and commercial painters answer calls while crews work, take quote requests, book site visits, and schedule jobs.",
+    "handles": [
+      [
+        "Quote requests",
+        "It asks about the property, the rooms or surfaces, and when the work is needed."
+      ],
+      [
+        "Site visits",
+        "Pursync books a visit for an estimate and confirms it by SMS."
+      ],
+      [
+        "Scheduling",
+        "Customers can confirm or move a start date without waiting for a callback."
+      ]
+    ],
+    "photo": "painters.jpg",
+    "alt": "Three paint tins with paint dripping down the sides"
+  },
+  {
+    "slug": "home-inspectors",
+    "name": "Home Inspectors",
+    "category": "realestate",
+    "icon": "realestate",
+    "card": "Inspectors booking inspections while they are on a property.",
+    "list": [
+      "Inspection bookings",
+      "What an inspection covers",
+      "Report questions passed on"
+    ],
+    "heading": "AI Receptionist Services for Home Inspectors",
+    "intro": "Pursync helps home inspectors answer calls from buyers and agents, book inspections, explain what an inspection covers, and pass questions about a report to the inspector.",
+    "handles": [
+      [
+        "Inspection bookings",
+        "It records the address, property type and access details, and books a time."
+      ],
+      [
+        "What is covered",
+        "Pursync explains the types of inspection you offer and how long each takes."
+      ],
+      [
+        "Report questions",
+        "Questions about a finished report go to the inspector who wrote it."
+      ]
+    ],
+    "photo": "home-inspectors.jpg",
+    "alt": "The front of a brick house"
+  },
+  {
+    "slug": "hvac",
+    "name": "HVAC Services",
+    "category": "home",
+    "icon": "hvac",
+    "card": "Heating and cooling firms flooded with calls when the weather turns.",
+    "list": [
+      "Repair and service bookings",
+      "Breakdowns flagged",
+      "Maintenance visits"
+    ],
+    "heading": "AI Receptionist Services for HVAC Companies",
+    "intro": "Pursync helps HVAC companies answer every call when demand peaks, book repairs and services, flag breakdowns to the person on call, and manage maintenance visits.",
+    "handles": [
+      [
+        "Repairs and servicing",
+        "It records the unit type, the problem and the address, and books a visit."
+      ],
+      [
+        "Breakdowns",
+        "No heating or cooling in extreme weather is passed to your on-call technician straight away."
+      ],
+      [
+        "Maintenance",
+        "Customers can book or move a regular service."
+      ]
+    ],
+    "photo": "hvac.jpg",
+    "alt": "An air conditioning unit in a brick wall"
+  },
+  {
+    "slug": "insurance-agents",
+    "name": "Independent Insurance Agents",
+    "category": "finance",
+    "icon": "shield",
+    "card": "Agents answering policy questions while they're with clients.",
+    "list": [
+      "Quote requests",
+      "Policy questions",
+      "Claims passed to the agent"
+    ],
+    "heading": "AI Receptionist Services for Independent Insurance Agents",
+    "intro": "Pursync helps independent insurance agents answer calls, take quote requests, answer general policy questions, and pass claims and advice requests to the agent.",
+    "handles": [
+      [
+        "Quote requests",
+        "It records the type of cover the caller needs and the details for a quote."
+      ],
+      [
+        "Policy questions",
+        "Pursync answers common questions such as renewal dates and the documents needed."
+      ],
+      [
+        "Claims and advice",
+        "Claims and anything that needs advice go straight to the agent with a summary."
+      ]
+    ],
+    "photo": "insurance-agents.jpg",
+    "alt": "Two people shaking hands in an office"
+  },
+  {
+    "slug": "interior-design",
+    "name": "Interior Design",
+    "category": "construction",
+    "icon": "interior",
+    "card": "Designers taking new enquiries while they're with clients.",
+    "list": [
+      "Project enquiries",
+      "Consultation bookings",
+      "Client questions passed on"
+    ],
+    "heading": "AI Receptionist Services for Interior Designers",
+    "intro": "Pursync helps interior designers answer calls, take the details of new projects, book consultations, and pass questions about live projects to the designer.",
+    "handles": [
+      [
+        "Project enquiries",
+        "It records the rooms, style, budget range and timeline."
+      ],
+      [
+        "Consultations",
+        "Pursync books a first consultation at a time that suits the client."
+      ],
+      [
+        "Existing clients",
+        "Questions about a live project go to the designer, with a summary."
+      ]
+    ],
+    "photo": "interior-design.jpg",
+    "alt": "A designed living room in grey and gold"
+  },
+  {
+    "slug": "it-msp",
+    "name": "IT Companies & MSPs",
+    "category": "it",
+    "icon": "it",
+    "card": "Managed service providers answering client support calls at any hour.",
+    "list": [
+      "Support tickets raised",
+      "Outages escalated",
+      "New client enquiries"
+    ],
+    "heading": "AI Receptionist Services for IT Companies & Managed Service Providers",
+    "intro": "Pursync helps IT companies and managed service providers answer client calls at any hour, raise and update support tickets, escalate outages to engineers, and take new client enquiries.",
+    "handles": [
+      [
+        "Support tickets",
+        "It records the client, the problem and how urgent it is, and raises a ticket."
+      ],
+      [
+        "Outages",
+        "Calls about systems that are down go straight to the engineer on call."
+      ],
+      [
+        "New clients",
+        "Pursync takes the details of businesses asking about your services."
+      ]
+    ],
+    "photo": "it-msp.jpg",
+    "alt": "Network cables in a server rack"
+  },
+  {
+    "slug": "landscaping",
+    "name": "Landscaping Services",
+    "category": "landscape",
+    "icon": "leaf",
+    "card": "Landscapers who are outdoors, not by the phone.",
+    "list": [
+      "Quote requests",
+      "Site visit bookings",
+      "Regular maintenance changes"
+    ],
+    "heading": "AI Receptionist Services for Landscaping Services",
+    "intro": "Pursync helps landscaping businesses answer calls while crews are outdoors, take quote requests, book site visits, and manage regular maintenance visits.",
+    "handles": [
+      [
+        "Quotes",
+        "It records the property, the work needed and the customer's timeline."
+      ],
+      [
+        "Site visits",
+        "Pursync books a visit to see the garden or grounds."
+      ],
+      [
+        "Regular maintenance",
+        "Customers can move or pause a regular visit."
+      ]
+    ],
+    "photo": "landscaping.jpg",
+    "alt": "A lawn mower on fresh grass"
+  },
+  {
+    "slug": "locksmiths",
+    "name": "Locksmith Services",
+    "category": "home",
+    "icon": "key",
+    "card": "Locksmiths who get the most urgent calls at the worst times.",
+    "list": [
+      "Lockouts flagged",
+      "Lock change bookings",
+      "Customer and address details"
+    ],
+    "heading": "AI Receptionist Services for Locksmiths",
+    "intro": "Pursync helps locksmiths answer every call, pass lockouts to the person on call, book lock changes and repairs, and record the customer's address and details.",
+    "handles": [
+      [
+        "Lockouts",
+        "Callers who are locked out are passed to your on-call locksmith straight away."
+      ],
+      [
+        "Bookings",
+        "Lock changes, repairs and security upgrades are booked into your schedule."
+      ],
+      [
+        "Customer details",
+        "It records the address, door type and contact details before you arrive."
+      ]
+    ],
+    "photo": "locksmiths.jpg",
+    "alt": "A hand turning a key in a door lock"
+  },
+  {
+    "slug": "marketing-design",
+    "name": "Marketing & Design Agencies",
+    "category": "marketing",
+    "icon": "marketing",
+    "card": "Agencies taking new business calls while the team is in meetings.",
+    "list": [
+      "New business enquiries",
+      "Discovery call bookings",
+      "Client calls routed"
+    ],
+    "heading": "AI Receptionist Services for Marketing & Design Agencies",
+    "intro": "Pursync helps marketing and design agencies answer calls, take new business enquiries, book discovery calls, and route existing clients to their account lead.",
+    "handles": [
+      [
+        "New business",
+        "It records the company, the project and the budget range."
+      ],
+      [
+        "Discovery calls",
+        "Pursync books a first call with your team."
+      ],
+      [
+        "Existing clients",
+        "Clients are passed to their account lead, with a summary."
+      ]
+    ],
+    "photo": "marketing-design.jpg",
+    "alt": "A team brainstorming around a table"
+  },
+  {
+    "slug": "media-entertainment",
+    "name": "Media & Entertainment",
+    "category": "media",
+    "icon": "media",
+    "card": "Studios and media houses taking calls from every direction.",
+    "list": [
+      "Booking and project enquiries",
+      "Common questions answered",
+      "Calls to the right team"
+    ],
+    "heading": "AI Receptionist Services for Media & Entertainment",
+    "intro": "Pursync helps media and entertainment businesses answer calls from clients, guests and the public, take booking and project enquiries, and route each caller to the right team.",
+    "handles": [
+      [
+        "Bookings and projects",
+        "It records what the caller needs, the dates and their contact details."
+      ],
+      [
+        "Common questions",
+        "Pursync answers questions about schedules, venues and how to get in touch."
+      ],
+      [
+        "The right team",
+        "Press, partners and clients are passed to the right person."
+      ]
+    ],
+    "photo": "media-entertainment.jpg",
+    "alt": "A film clapperboard and a film reel"
+  },
+  {
+    "slug": "mortgage-brokers",
+    "name": "Mortgage Brokers",
+    "category": "finance",
+    "icon": "realestate",
+    "card": "Brokers answering new enquiries while they're with clients.",
+    "list": [
+      "New mortgage enquiries",
+      "Application status",
+      "Document questions"
+    ],
+    "heading": "AI Receptionist Services for Mortgage Brokers",
+    "intro": "Pursync helps mortgage brokers answer calls, take new enquiries, share application status, and explain the documents applicants need.",
+    "handles": [
+      [
+        "New enquiries",
+        "It records what the caller is looking for, the property and their timeline."
+      ],
+      [
+        "Application status",
+        "Verified applicants hear where their application stands."
+      ],
+      [
+        "Documents",
+        "Pursync explains the documents needed and sends a checklist by SMS."
+      ]
+    ],
+    "photo": "mortgage-brokers.jpg",
+    "alt": "Letter tiles spelling housing loan"
+  },
+  {
+    "slug": "movers",
+    "name": "Movers",
+    "category": "transport",
+    "icon": "box",
+    "card": "Moving companies quoting jobs while crews are on the road.",
+    "list": [
+      "Quote requests",
+      "Move date bookings",
+      "Moving day questions"
+    ],
+    "heading": "AI Receptionist Services for Moving Companies",
+    "intro": "Pursync helps moving companies answer every call, take quote requests, book and move dates, and answer customers' questions about moving day.",
+    "handles": [
+      [
+        "Quotes",
+        "It records the old and new addresses, the size of the home and the moving date."
+      ],
+      [
+        "Bookings",
+        "Pursync books the move and confirms it by SMS."
+      ],
+      [
+        "Moving day",
+        "Customers can check arrival times and what to get ready."
+      ]
+    ],
+    "photo": "movers.jpg",
+    "alt": "Cardboard boxes being packed"
+  },
+  {
+    "slug": "music-teachers",
+    "name": "Music Teachers",
+    "category": "education",
+    "icon": "music",
+    "card": "Teachers who can't answer the phone mid-lesson.",
+    "list": [
+      "Lesson enquiries",
+      "Trial lesson bookings",
+      "Reschedules"
+    ],
+    "heading": "AI Receptionist Services for Music Teachers & Schools",
+    "intro": "Pursync helps music teachers and schools answer calls during lessons, explain the lessons on offer, book trial lessons, and move existing lessons.",
+    "handles": [
+      [
+        "Lesson enquiries",
+        "Pursync explains instruments, levels and lesson times."
+      ],
+      [
+        "Trial lessons",
+        "It books a trial lesson and sends the details by SMS."
+      ],
+      [
+        "Reschedules",
+        "Students can move a lesson to another free slot."
+      ]
+    ],
+    "photo": "music-teachers.jpg",
+    "alt": "A student practising at a piano"
+  },
+  {
+    "slug": "nanny-childcare",
+    "name": "Nanny & Childcare Services",
+    "category": "education",
+    "icon": "staffing",
+    "card": "Agencies matching families and carers while the phone rings.",
+    "list": [
+      "Family enquiries",
+      "Carer applications",
+      "Urgent cover requests"
+    ],
+    "heading": "AI Receptionist Services for Nanny & Childcare Agencies",
+    "intro": "Pursync helps nanny and childcare agencies answer calls from families and carers, take the details of new requests, collect applications, and pass urgent cover requests to your team.",
+    "handles": [
+      [
+        "Family enquiries",
+        "It records the children's ages, the hours needed and the start date."
+      ],
+      [
+        "Carer applications",
+        "Pursync takes applicants' details and experience for your team to review."
+      ],
+      [
+        "Urgent cover",
+        "Last-minute requests are passed to your team straight away."
+      ]
+    ],
+    "photo": "nanny-childcare.jpg",
+    "alt": "An adult reading with a young child"
+  },
+  {
+    "slug": "notary",
+    "name": "Notary Services",
+    "category": "legal",
+    "icon": "legal",
+    "card": "Notaries booking appointments between signings.",
+    "list": [
+      "Appointment bookings",
+      "Document and ID questions",
+      "Mobile visit requests"
+    ],
+    "heading": "AI Receptionist Services for Notary Services",
+    "intro": "Pursync helps notaries answer calls between signings, book appointments, explain the documents and ID callers need to bring, and record requests for mobile visits.",
+    "handles": [
+      [
+        "Appointments",
+        "It books a time and confirms it by SMS."
+      ],
+      [
+        "What to bring",
+        "Pursync explains the ID and documents needed for each type of service."
+      ],
+      [
+        "Mobile visits",
+        "Requests for a visit are recorded with the address and time."
+      ]
+    ],
+    "photo": "notary.jpg",
+    "alt": "A person writing at a desk"
+  },
+  {
+    "slug": "party-rentals",
+    "name": "Party Supplies & Rentals",
+    "category": "lifestyle",
+    "icon": "events",
+    "card": "Rental businesses taking bookings in the busy season.",
+    "list": [
+      "Bookings",
+      "Delivery and pickup times",
+      "Order changes"
+    ],
+    "heading": "AI Receptionist Services for Party Supply & Rental Businesses",
+    "intro": "Pursync helps party supply and rental businesses answer every call, take bookings, confirm delivery and pickup times, and record changes to an order.",
+    "handles": [
+      [
+        "Bookings",
+        "It takes the date, the items and the delivery address."
+      ],
+      [
+        "Delivery and pickup",
+        "Customers can confirm when items will arrive and be collected."
+      ],
+      [
+        "Changes",
+        "Changes to an order are recorded and passed to your team."
+      ]
+    ],
+    "photo": "party-rentals.jpg",
+    "alt": "Party hats, ribbons and decorations"
+  },
+  {
+    "slug": "pest-control",
+    "name": "Pest Control",
+    "category": "home",
+    "icon": "home",
+    "card": "Pest control firms answering worried callers all day.",
+    "list": [
+      "Inspection and treatment bookings",
+      "Urgent problems flagged",
+      "Follow-up visits"
+    ],
+    "heading": "AI Receptionist Services for Pest Control Companies",
+    "intro": "Pursync helps pest control companies answer calls, book inspections and treatments, flag urgent problems, and schedule follow-up visits.",
+    "handles": [
+      [
+        "Bookings",
+        "It records the pest, the property and the address, and books a visit."
+      ],
+      [
+        "Urgent problems",
+        "Infestations in kitchens, schools or clinics are passed to your team straight away."
+      ],
+      [
+        "Follow-ups",
+        "Customers can book or move a follow-up treatment."
+      ]
+    ],
+    "photo": "pest-control.jpg",
+    "alt": "Homes on a hillside in the evening"
+  },
+  {
+    "slug": "photography",
+    "name": "Photography Services",
+    "category": "lifestyle",
+    "icon": "camera",
+    "card": "Photographers who are behind the camera when clients call.",
+    "list": [
+      "Shoot enquiries",
+      "Session bookings",
+      "Photo delivery questions"
+    ],
+    "heading": "AI Receptionist Services for Photographers & Studios",
+    "intro": "Pursync helps photographers and studios answer calls during shoots, take enquiries, book sessions, and answer questions about when photos will be ready.",
+    "handles": [
+      [
+        "Enquiries",
+        "It records the type of shoot, the date, the location and the number of people."
+      ],
+      [
+        "Sessions",
+        "Pursync books a session or consultation and confirms it by SMS."
+      ],
+      [
+        "Photo delivery",
+        "Clients can ask when their photos will be ready."
+      ]
+    ],
+    "photo": "photography.jpg",
+    "alt": "A photographer holding a camera with a long lens"
+  },
+  {
+    "slug": "plumbing",
+    "name": "Plumbing Services",
+    "category": "home",
+    "icon": "home",
+    "card": "Plumbers who are under a sink when the next job calls.",
+    "list": [
+      "Job bookings",
+      "Leaks and emergencies flagged",
+      "Customer and address details"
+    ],
+    "heading": "AI Receptionist Services for Plumbers",
+    "intro": "Pursync helps plumbers answer calls while they work, book jobs, pass leaks and emergencies to the person on call, and record the customer's details.",
+    "handles": [
+      [
+        "Bookings",
+        "It records the problem, the property and a suitable time, and books the job."
+      ],
+      [
+        "Emergencies",
+        "Burst pipes, flooding and blocked drains are passed to your on-call plumber straight away."
+      ],
+      [
+        "Customer details",
+        "The address and contact details are saved with the job."
+      ]
+    ],
+    "photo": "plumbing.jpg",
+    "alt": "A tap over a bathroom sink"
+  },
+  {
+    "slug": "pool-services",
+    "name": "Pool Services",
+    "category": "home",
+    "icon": "pool",
+    "card": "Pool companies booking cleans and repairs from the poolside.",
+    "list": [
+      "Cleaning and repair bookings",
+      "Regular service changes",
+      "Equipment problems"
+    ],
+    "heading": "AI Receptionist Services for Pool Service Companies",
+    "intro": "Pursync helps pool service companies answer calls, book cleans and repairs, manage regular service visits, and record equipment problems.",
+    "handles": [
+      [
+        "Bookings",
+        "It records the pool, the work needed and the address."
+      ],
+      [
+        "Regular service",
+        "Customers can move or pause a regular visit."
+      ],
+      [
+        "Equipment problems",
+        "Pump and filter problems are recorded and passed to a technician."
+      ]
+    ],
+    "photo": "pool-services.jpg",
+    "alt": "A clean swimming pool beside a deck"
+  },
+  {
+    "slug": "print-shops",
+    "name": "Print Shops",
+    "category": "retail",
+    "icon": "print",
+    "card": "Print shops answering order questions while the presses run.",
+    "list": [
+      "Quote requests",
+      "Order status",
+      "File and format questions"
+    ],
+    "heading": "AI Receptionist Services for Print Shops",
+    "intro": "Pursync helps print shops answer calls, take quote requests, share order status, and answer common questions about files and formats.",
+    "handles": [
+      [
+        "Quotes",
+        "It records the product, quantity, size and deadline."
+      ],
+      [
+        "Order status",
+        "Customers can check whether their order is ready for collection or delivery."
+      ],
+      [
+        "Files and formats",
+        "Pursync answers common questions about file types and sizes."
+      ]
+    ],
+    "photo": "print-shops.jpg",
+    "alt": "Printed labels and tags on a work table"
+  },
+  {
+    "slug": "public-relations",
+    "name": "Public Relations",
+    "category": "marketing",
+    "icon": "marketing",
+    "card": "PR firms answering press and client calls at once.",
+    "list": [
+      "Media enquiries routed",
+      "New client enquiries",
+      "Messages for account leads"
+    ],
+    "heading": "AI Receptionist Services for Public Relations Firms",
+    "intro": "Pursync helps public relations firms answer calls, route media enquiries to the right person, take new client enquiries, and pass messages to account leads.",
+    "handles": [
+      [
+        "Media enquiries",
+        "Journalists are passed to the right person, with their deadline noted."
+      ],
+      [
+        "New clients",
+        "It records the company, what they need and their timeline."
+      ],
+      [
+        "Messages",
+        "Messages for an account lead are recorded and sent on with a summary."
+      ]
+    ],
+    "photo": "public-relations.jpg",
+    "alt": "A person speaking into a microphone"
+  },
+  {
+    "slug": "refinishing",
+    "name": "Refinishing Companies",
+    "category": "construction",
+    "icon": "construction",
+    "card": "Refinishers quoting floors, cabinets and tubs between jobs.",
+    "list": [
+      "Quote requests",
+      "Job scheduling",
+      "Preparation questions"
+    ],
+    "heading": "AI Receptionist Services for Refinishing Companies",
+    "intro": "Pursync helps refinishing companies answer calls, take quote requests for floors, cabinets, bathtubs and furniture, schedule jobs, and explain how customers should prepare.",
+    "handles": [
+      [
+        "Quotes",
+        "It records what needs refinishing, its size and its condition."
+      ],
+      [
+        "Scheduling",
+        "Pursync books or moves job dates and confirms them by SMS."
+      ],
+      [
+        "Preparation",
+        "Customers hear how to prepare and how long the job will take."
+      ]
+    ],
+    "photo": "refinishing.jpg",
+    "alt": "Hands planing a piece of wood"
+  },
+  {
+    "slug": "roofing",
+    "name": "Roofing Services",
+    "category": "construction",
+    "icon": "realestate",
+    "card": "Roofers flooded with calls after every storm.",
+    "list": [
+      "Inspection and quote requests",
+      "Leaks flagged",
+      "Job scheduling"
+    ],
+    "heading": "AI Receptionist Services for Roofing Companies",
+    "intro": "Pursync helps roofing companies answer every call, take inspection and quote requests, flag leaks and storm damage, and schedule jobs.",
+    "handles": [
+      [
+        "Inspections and quotes",
+        "It records the property, the roof type and the problem."
+      ],
+      [
+        "Leaks and damage",
+        "Active leaks and storm damage are passed to your team straight away."
+      ],
+      [
+        "Scheduling",
+        "Customers can confirm or move a job date."
+      ]
+    ],
+    "photo": "roofing.jpg",
+    "alt": "Rows of roof shingles"
+  },
+  {
+    "slug": "social-media-marketing",
+    "name": "Social Media Marketing",
+    "category": "marketing",
+    "icon": "marketing",
+    "card": "Social media teams who would rather post than pick up the phone.",
+    "list": [
+      "New client enquiries",
+      "Discovery call bookings",
+      "Client messages passed on"
+    ],
+    "heading": "AI Receptionist Services for Social Media Marketing Agencies",
+    "intro": "Pursync helps social media marketing agencies answer calls, take new client enquiries, book discovery calls, and pass client messages to the right account manager.",
+    "handles": [
+      [
+        "New clients",
+        "It records the business, the platforms and the goals."
+      ],
+      [
+        "Discovery calls",
+        "Pursync books a first call with your team."
+      ],
+      [
+        "Client messages",
+        "Messages for an account manager are passed on with a summary."
+      ]
+    ],
+    "photo": "social-media-marketing.jpg",
+    "alt": "A phone showing social media apps"
+  },
+  {
+    "slug": "software-saas",
+    "name": "Software & SaaS Companies",
+    "category": "it",
+    "icon": "it",
+    "card": "Software companies answering sales and support calls together.",
+    "list": [
+      "Sales enquiries",
+      "Support tickets",
+      "Account questions"
+    ],
+    "heading": "AI Receptionist Services for Software & SaaS Companies",
+    "intro": "Pursync helps software and SaaS companies answer calls, take sales enquiries, raise support tickets, and pass account and billing questions to the right team.",
+    "handles": [
+      [
+        "Sales enquiries",
+        "It records the company, the team size and what they need, and books a demo."
+      ],
+      [
+        "Support",
+        "Pursync raises a ticket with the problem and how urgent it is."
+      ],
+      [
+        "Accounts and billing",
+        "Account and billing questions go to the right team."
+      ]
+    ],
+    "photo": "software-saas.jpg",
+    "alt": "Two developers writing code"
+  },
+  {
+    "slug": "solar-energy",
+    "name": "Solar Energy",
+    "category": "home",
+    "icon": "sun",
+    "card": "Solar installers handling enquiries, surveys and service calls.",
+    "list": [
+      "Installation enquiries",
+      "Site survey bookings",
+      "Service and fault calls"
+    ],
+    "heading": "AI Receptionist Services for Solar Energy Companies",
+    "intro": "Pursync helps solar companies answer calls, take installation enquiries, book site surveys, and record service and fault reports for your technicians.",
+    "handles": [
+      [
+        "Installation enquiries",
+        "It records the property, the roof type and what the customer wants."
+      ],
+      [
+        "Site surveys",
+        "Pursync books a survey and confirms it by SMS."
+      ],
+      [
+        "Service and faults",
+        "Faults are recorded and passed to a technician."
+      ]
+    ],
+    "photo": "solar-energy.jpg",
+    "alt": "A wind turbine on a hillside"
+  },
+  {
+    "slug": "staffing-agencies",
+    "name": "Staffing Agencies",
+    "category": "staffing",
+    "icon": "staffing",
+    "card": "Agencies answering candidates and clients at the same time.",
+    "list": [
+      "Candidate enquiries",
+      "Client job requests",
+      "Shift and timesheet questions"
+    ],
+    "heading": "AI Receptionist Services for Staffing Agencies",
+    "intro": "Pursync helps staffing agencies answer calls from candidates and clients, take job requests, record candidate details, and answer common questions about shifts and timesheets.",
+    "handles": [
+      [
+        "Candidates",
+        "It records the candidate's skills, experience and availability."
+      ],
+      [
+        "Client requests",
+        "Pursync takes the role, location, dates and number of people needed."
+      ],
+      [
+        "Shifts and timesheets",
+        "Common questions are answered, and anything else goes to a recruiter."
+      ]
+    ],
+    "photo": "staffing-agencies.jpg",
+    "alt": "A job interview around a table"
+  },
+  {
+    "slug": "taxi-services",
+    "name": "Taxi Services",
+    "category": "transport",
+    "icon": "auto",
+    "card": "Taxi firms taking bookings every hour of the day.",
+    "list": [
+      "Ride bookings",
+      "Arrival time questions",
+      "Lost property"
+    ],
+    "heading": "AI Receptionist Services for Taxi Companies",
+    "intro": "Pursync helps taxi companies answer every call, take bookings, answer questions about arrival times, and record lost property reports.",
+    "handles": [
+      [
+        "Bookings",
+        "It records the pickup, the destination and the time, and confirms by SMS."
+      ],
+      [
+        "Arrival times",
+        "Callers can ask when their car will arrive."
+      ],
+      [
+        "Lost property",
+        "Lost items are recorded with the trip details and passed to your team."
+      ]
+    ],
+    "photo": "taxi-services.jpg",
+    "alt": "A yellow taxi in city traffic"
+  },
+  {
+    "slug": "travel-agencies",
+    "name": "Travel Agencies",
+    "category": "lifestyle",
+    "icon": "plane",
+    "card": "Agencies answering trip questions while planning someone else's.",
+    "list": [
+      "Trip enquiries",
+      "Booking changes",
+      "Urgent traveller calls"
+    ],
+    "heading": "AI Receptionist Services for Travel Agencies",
+    "intro": "Pursync helps travel agencies answer calls, take the details of new trip enquiries, record booking changes, and pass urgent calls from travellers to your team.",
+    "handles": [
+      [
+        "Trip enquiries",
+        "It records the destination, dates, number of travellers and budget range."
+      ],
+      [
+        "Booking changes",
+        "Change requests are recorded and passed to the agent who booked the trip."
+      ],
+      [
+        "Travellers on the road",
+        "Urgent calls from travellers go to your team straight away."
+      ]
+    ],
+    "photo": "travel-agencies.jpg",
+    "alt": "Passport, tickets, maps and a camera ready for a trip"
+  },
+  {
+    "slug": "trucking-logistics",
+    "name": "Trucking & Logistics",
+    "category": "transport",
+    "icon": "transport",
+    "card": "Logistics firms answering load and delivery calls around the clock.",
+    "list": [
+      "Load and quote requests",
+      "Shipment status",
+      "Driver and dispatch calls"
+    ],
+    "heading": "AI Receptionist Services for Trucking & Logistics Companies",
+    "intro": "Pursync helps trucking and logistics companies answer calls at any hour, take load and quote requests, share shipment status, and route driver calls to dispatch.",
+    "handles": [
+      [
+        "Loads and quotes",
+        "It records the pickup, the destination, the load type and the dates."
+      ],
+      [
+        "Shipment status",
+        "Customers can ask where a shipment is and when it should arrive."
+      ],
+      [
+        "Dispatch",
+        "Driver calls and problems on the road go straight to dispatch."
+      ]
+    ],
+    "photo": "trucking-logistics.jpg",
+    "alt": "Shipping containers in a yard, seen from above"
+  },
+  {
+    "slug": "tutoring",
+    "name": "Tutoring & Education",
+    "category": "education",
+    "icon": "education",
+    "card": "Tutors answering parents' calls while they teach.",
+    "list": [
+      "Subject and level enquiries",
+      "Trial session bookings",
+      "Reschedules"
+    ],
+    "heading": "AI Receptionist Services for Tutors & Tutoring Centres",
+    "intro": "Pursync helps tutors and tutoring centres answer calls, explain subjects and levels, book trial sessions, and move existing sessions.",
+    "handles": [
+      [
+        "Enquiries",
+        "It records the student's subject, level and goals."
+      ],
+      [
+        "Trial sessions",
+        "Pursync books a trial session and sends the details by SMS."
+      ],
+      [
+        "Reschedules",
+        "Families can move a session to another free slot."
+      ]
+    ],
+    "photo": "tutoring.jpg",
+    "alt": "Students working through books together"
+  },
+  {
+    "slug": "veterinary",
+    "name": "Veterinary Clinics",
+    "category": "vet",
+    "icon": "paw",
+    "card": "Vet clinics answering worried owners between appointments.",
+    "list": [
+      "Book, move or cancel",
+      "Emergencies flagged",
+      "Vaccination and visit questions"
+    ],
+    "heading": "AI Receptionist Services for Veterinary Clinics",
+    "intro": "Pursync helps veterinary clinics answer calls, book and move appointments, pass emergencies to your staff, and answer common questions about vaccinations and visits.",
+    "handles": [
+      [
+        "Appointments",
+        "Owners can book, move or cancel an appointment and get a confirmation by SMS."
+      ],
+      [
+        "Emergencies",
+        "Calls about an injured or very unwell animal go straight to your staff."
+      ],
+      [
+        "Common questions",
+        "Pursync answers questions about vaccinations, opening hours and what to bring."
+      ]
+    ],
+    "photo": "veterinary.jpg",
+    "alt": "A dog out on a walk with its owner"
+  },
+  {
+    "slug": "wedding-planning",
+    "name": "Wedding Planning",
+    "category": "lifestyle",
+    "icon": "events",
+    "card": "Planners taking enquiries while running someone's big day.",
+    "list": [
+      "New wedding enquiries",
+      "Consultation bookings",
+      "Couples' questions passed on"
+    ],
+    "heading": "AI Receptionist Services for Wedding Planners",
+    "intro": "Pursync helps wedding planners answer calls, take the details of new enquiries, book consultations, and pass questions from booked couples to their planner.",
+    "handles": [
+      [
+        "New enquiries",
+        "It records the date, venue, guest numbers and budget range."
+      ],
+      [
+        "Consultations",
+        "Pursync books a first meeting at a time that suits the couple."
+      ],
+      [
+        "Booked couples",
+        "Questions about a booked wedding go to the planner in charge."
+      ]
+    ],
+    "photo": "wedding-planning.jpg",
+    "alt": "Tables set for a wedding under a marquee"
+  }
+]

@@ -435,17 +435,17 @@
     var audioDir = root.getAttribute("data-audio");
     var LAST = steps.length - 1, cur = -1, sound = false, auto = false, autoScroll = 0, token = 0;
     var TIMES = ["00:00", "00:01", "00:06", "00:13", "00:15", "00:17", "00:24", "00:29", "00:04"];
-    var STATUS = ["Incoming call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Resolved on the call", "Call logged", "Handed to an officer"];
+    var STATUS = ["Incoming call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Pursync on the call", "Resolved on the call", "Call logged", "Handed to a nurse"];
     var LINES = {
       0: [{ s: "ring" }],
       1: [{ who: "ai", t: "Hello, this is Pursync, an automated assistant. This call is recorded. How can I help?" }],
-      2: [{ who: "caller", t: "I paid my property tax online on Monday, but I never got the receipt." }],
-      3: [{ who: "ai", t: "I can check that. What's your property ID?" }, { who: "caller", t: "P T, zero four seven one, two two zero nine." }],
+      2: [{ who: "caller", t: "I had a blood test on Monday, but I haven't got my report yet." }],
+      3: [{ who: "ai", t: "I can check that. What's your patient ID?" }, { who: "caller", t: "M R, zero four seven one, two two zero nine." }],
       4: [{ s: "tick" }],
       5: [{ s: "blip" }],
-      6: [{ who: "ai", t: "Your payment came through on Monday. I've sent the receipt to your phone by SMS." }, { s: "sms" }],
+      6: [{ who: "ai", t: "Your report is ready. I've sent a secure link to your phone by SMS." }, { s: "sms" }],
       7: [{ s: "tick" }],
-      8: [{ who: "caller", t: "This is the third time I'm calling about the streetlight on my road!" }, { who: "ai", t: "I'm sorry. I'm connecting you to an officer now, and I've told them everything." }, { s: "transfer" }]
+      8: [{ who: "caller", t: "My son has had a high fever since last night. I'm really worried." }, { who: "ai", t: "I'm connecting you to a nurse now, and I've told them everything." }, { s: "transfer" }]
     };
 
     /* sound effects, made in the browser */
@@ -655,41 +655,6 @@
     sel(0);
   });
 
-  /* ---------- rush hour explorer (shapes are illustrative) ---------- */
-  $$("[data-rush]").forEach(function (root) {
-    var R = [
-      { n: "Municipal services", h: "The due date brings everyone at once.", p: "Tax and bill questions pile up in the morning, and complaints carry on into the evening.", q: "Your complaint is logged. I've sent the number to your phone.", o: ["Payment status shared", "Complaints logged", "Documents listed by SMS", "Disputes sent to an officer"], open: [10, 17], v: [1,1,0,0,0,1,3,5,7,8,10,10,9,7,7,6,6,7,7,6,5,4,2,1] },
-      { n: "Hospitals and clinics", h: "Everyone wants the first slot.", p: "Booking calls arrive before the desk opens. Anything urgent goes straight to staff.", q: "Saturday morning is free. Shall I book it for you?", o: ["Appointments booked", "Appointments moved", "Doctor timings shared", "Urgent calls put through"], open: [9, 18], v: [2,1,1,1,2,4,7,10,10,9,8,6,5,4,5,6,6,7,7,6,5,4,3,2] },
-      { n: "Electricity and water", h: "One fault, and the whole street calls.", p: "Outages don't keep office hours. The evening is when people notice, and when they all ring.", q: "We know about the fault. I'll text you when power is back.", o: ["Outages reported", "Restore alerts set up", "Bill questions answered", "Hazards put through at once"], open: [10, 17], v: [3,2,2,1,2,3,4,5,5,5,5,5,4,4,4,5,6,7,9,10,10,9,7,5] },
-      { n: "Colleges", h: "Results day fills every line.", p: "Students ask during the day. Parents call after work, when the office has closed.", q: "Your documents are verified. Counselling is the next step.", o: ["Application status shared", "Fee questions answered", "Dates and documents sent", "Special cases to the office"], open: [9, 16], v: [1,0,0,0,0,0,1,3,5,8,10,9,8,6,6,6,6,7,8,9,8,6,4,2] },
-      { n: "IT helpdesks", h: "Monday, nine o'clock, nobody can log in.", p: "The same access problems open every day. Late shifts need help too.", q: "I've raised a ticket with the steps we already tried.", o: ["Access requests raised", "First fixes tried", "Ticket status shared", "Outages sent to engineers"], open: [9, 18], v: [2,2,1,1,1,2,3,6,9,10,9,7,5,6,7,6,5,4,4,3,3,3,3,2] }
-    ];
-    var tabs = $(".rush-tabs", root), chart = $(".rush-chart", root), panel = $(".rush-panel", root), cur = 0, timer = null, vis = false, user = false;
-    tabs.innerHTML = R.map(function (r, i) { return '<button type="button" role="tab" id="rt' + i + '" aria-controls="rush-panel">' + esc(r.n) + "</button>"; }).join("");
-    panel.id = "rush-panel";
-    for (var k = 0; k < 24; k++) { var b = document.createElement("i"); b.style.transitionDelay = k * 14 + "ms"; chart.appendChild(b); }
-    var bars = $$("i", chart), btns = $$("button", tabs);
-    var show = function (i) {
-      cur = i; var r = R[i];
-      btns.forEach(function (x, j) { x.setAttribute("aria-selected", j === i ? "true" : "false"); x.tabIndex = j === i ? 0 : -1; });
-      panel.setAttribute("aria-labelledby", "rt" + i);
-      $("h3", root).textContent = r.h; $(".rush-p", root).textContent = r.p; $("blockquote p", root).textContent = "“" + r.q + "”";
-      $(".rush-out", root).innerHTML = r.o.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("");
-      bars.forEach(function (x, h) { x.style.height = 4 + r.v[h] * 9.6 + "%"; x.className = h >= r.open[0] && h < r.open[1] ? "" : "off"; });
-      chart.setAttribute("aria-label", "Illustration of how calls to " + r.n.toLowerCase() + " could spread over a day. " + r.p);
-    };
-    var loop = function () { clearTimeout(timer); if (user || RM || !vis) return; timer = setTimeout(function () { show((cur + 1) % R.length); loop(); }, 5200); };
-    btns.forEach(function (x, i) {
-      x.addEventListener("click", function () { user = true; clearTimeout(timer); show(i); });
-      x.addEventListener("keydown", function (e) {
-        var d = e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : e.key === "ArrowUp" || e.key === "ArrowLeft" ? -1 : 0;
-        if (d) { e.preventDefault(); user = true; clearTimeout(timer); show((i + d + R.length) % R.length); btns[cur].focus(); }
-      });
-    });
-    show(0);
-    onView(root, function (v) { vis = v; if (v) loop(); else clearTimeout(timer); });
-  });
-
   /* ---------- contact form ---------- */
   var form = $("form[data-contact]");
   if (form) {
@@ -742,6 +707,31 @@
         .catch(function () { show("bad", "Sorry, that didn't go through. Please try again, or email <a href=\"mailto:" + to + "\">" + to + "</a>."); })
         .then(function () { b.disabled = false; b.textContent = label; });
     });
+  }
+
+  /* ---------- use cases: industry search and category filter ---------- */
+  var indF = $("[data-ind-filter]"), indT = $("[data-ind-tiles]");
+  if (indF && indT) {
+    var q = $("input", indF), cnt = $(".ind-count span", indF), none = $(".ind-none"), cat = "all";
+    var cards = $$(".tile-link", indT);
+    var norm = function (t) { return t.toLowerCase().replace(/&/g, "and").replace(/\s+/g, " ").trim(); };
+    cards.forEach(function (c) { c._t = norm(c.textContent); });
+    var apply = function () {
+      var term = norm(q.value), n = 0;
+      cards.forEach(function (c) {
+        var ok = (cat === "all" || c.getAttribute("data-cat") === cat) && (!term || c._t.indexOf(term) > -1);
+        c.hidden = !ok; if (ok) { n++; c.classList.add("in"); }
+      });
+      cnt.textContent = n; if (none) none.hidden = n > 0;
+    };
+    $$(".tab", indF).forEach(function (b) {
+      b.addEventListener("click", function () {
+        cat = b.getAttribute("data-cat");
+        $$(".tab", indF).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        apply();
+      });
+    });
+    q.addEventListener("input", apply);
   }
 
   /* ---------- footer year ---------- */
